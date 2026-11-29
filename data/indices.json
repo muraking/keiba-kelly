@@ -175414,6 +175414,73 @@
               "fuku_min": 6.8,
               "fuku_max": 11.1
             }
+          },
+          "8": {
+            "1": {
+              "tan": 7.0,
+              "fuku_min": 1.9,
+              "fuku_max": 2.6
+            },
+            "2": {
+              "tan": 89.0,
+              "fuku_min": 16.9,
+              "fuku_max": 24.9
+            },
+            "3": {
+              "tan": 26.8,
+              "fuku_min": 5.6,
+              "fuku_max": 8.0
+            },
+            "4": {
+              "tan": 77.4,
+              "fuku_min": 15.8,
+              "fuku_max": 23.2
+            },
+            "5": {
+              "tan": 23.4,
+              "fuku_min": 4.6,
+              "fuku_max": 6.5
+            },
+            "6": {
+              "tan": 13.8,
+              "fuku_min": 3.5,
+              "fuku_max": 4.9
+            },
+            "7": {
+              "tan": 4.4,
+              "fuku_min": 1.7,
+              "fuku_max": 2.2
+            },
+            "8": {
+              "tan": 9.9,
+              "fuku_min": 2.2,
+              "fuku_max": 3.0
+            },
+            "9": {
+              "tan": 3.8,
+              "fuku_min": 1.5,
+              "fuku_max": 1.9
+            },
+            "10": {
+              "tan": 106.2,
+              "fuku_min": 10.8,
+              "fuku_max": 15.8
+            },
+            "11": {
+              "tan": 185.8,
+              "fuku_min": 34.4,
+              "fuku_max": 50.4
+            },
+            "12": {
+              "tan": 5.0,
+              "fuku_min": 1.8,
+              "fuku_max": 2.4
+            },
+            "13": {
+              "tan": 7.6,
+              "fuku_min": 2.0,
+              "fuku_max": 2.8
+            }
           }
         },
         "東京(日)": {
@@ -175918,7 +175985,7 @@
           }
         }
       },
-      "jra_odds_updated": "2026-11-29T13:08:22.564120+09:00"
+      "jra_odds_updated": "2026-11-29T13:27:21.272455+09:00"
     }
   },
   "_settings": {
