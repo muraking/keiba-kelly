@@ -175028,9 +175028,88 @@
               "fuku_max": 4.4
             }
           }
+        },
+        "東京(日)": {
+          "2": {
+            "1": {
+              "tan": 2.9,
+              "fuku_min": 1.2,
+              "fuku_max": 1.6
+            },
+            "2": {
+              "tan": 25.6,
+              "fuku_min": 3.7,
+              "fuku_max": 7.0
+            },
+            "3": {
+              "tan": 17.6,
+              "fuku_min": 3.6,
+              "fuku_max": 6.8
+            },
+            "4": {
+              "tan": 20.9,
+              "fuku_min": 2.9,
+              "fuku_max": 5.3
+            },
+            "5": {
+              "tan": 207.2,
+              "fuku_min": 25.4,
+              "fuku_max": 51.1
+            },
+            "6": {
+              "tan": 6.4,
+              "fuku_min": 1.5,
+              "fuku_max": 2.6
+            },
+            "7": {
+              "tan": 53.2,
+              "fuku_min": 5.2,
+              "fuku_max": 10.2
+            },
+            "8": {
+              "tan": 2.4,
+              "fuku_min": 1.1,
+              "fuku_max": 1.4
+            },
+            "9": {
+              "tan": 346.7,
+              "fuku_min": 44.5,
+              "fuku_max": 89.7
+            },
+            "10": {
+              "tan": 175.8,
+              "fuku_min": 19.2,
+              "fuku_max": 38.6
+            },
+            "11": {
+              "tan": 65.4,
+              "fuku_min": 7.4,
+              "fuku_max": 14.5
+            },
+            "12": {
+              "tan": 50.9,
+              "fuku_min": 7.3,
+              "fuku_max": 14.4
+            },
+            "13": {
+              "tan": 10.5,
+              "fuku_min": 2.3,
+              "fuku_max": 4.2
+            },
+            "14": {
+              "tan": 18.8,
+              "fuku_min": 2.2,
+              "fuku_max": 4.0
+            },
+            "15": {
+              "tan": 444.3,
+              "fuku_min": 64.5,
+              "fuku_max": 130.2
+            }
+          }
         }
       },
-      "jra_odds_updated": "2026-11-29T09:33:22.410114+09:00"
+      "jra_odds_updated": "2026-11-29T09:48:23.686228+09:00"
     }
   },
   "_settings": {
