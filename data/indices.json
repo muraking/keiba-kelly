@@ -179817,6 +179817,68 @@
               "fuku_min": 4.9,
               "fuku_max": 8.4
             }
+          },
+          "2": {
+            "1": {
+              "tan": 57.8,
+              "fuku_min": 5.1,
+              "fuku_max": 9.9
+            },
+            "2": {
+              "tan": 67.9,
+              "fuku_min": 7.6,
+              "fuku_max": 15.2
+            },
+            "3": {
+              "tan": 44.8,
+              "fuku_min": 5.6,
+              "fuku_max": 11.0
+            },
+            "4": {
+              "tan": 8.2,
+              "fuku_min": 2.5,
+              "fuku_max": 4.6
+            },
+            "5": {
+              "tan": 139.0,
+              "fuku_min": 13.9,
+              "fuku_max": 28.0
+            },
+            "6": {
+              "tan": 9.4,
+              "fuku_min": 1.9,
+              "fuku_max": 3.4
+            },
+            "7": {
+              "tan": 6.6,
+              "fuku_min": 1.5,
+              "fuku_max": 2.6
+            },
+            "8": {
+              "tan": 4.9,
+              "fuku_min": 1.5,
+              "fuku_max": 2.6
+            },
+            "9": {
+              "tan": 90.4,
+              "fuku_min": 9.2,
+              "fuku_max": 18.4
+            },
+            "10": {
+              "tan": 2.1,
+              "fuku_min": 1.1,
+              "fuku_max": 1.1
+            },
+            "11": {
+              "tan": 13.9,
+              "fuku_min": 2.6,
+              "fuku_max": 4.9
+            },
+            "12": {
+              "tan": 17.5,
+              "fuku_min": 3.1,
+              "fuku_max": 5.9
+            }
           }
         },
         "中山(日)": {
@@ -179963,7 +180025,7 @@
           }
         }
       },
-      "jra_odds_updated": "2026-12-06T09:53:25.368095+09:00"
+      "jra_odds_updated": "2026-12-06T10:03:29.327807+09:00"
     }
   },
   "_settings": {
