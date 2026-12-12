@@ -183746,10 +183746,47 @@
               "fuku_min": 2.2,
               "fuku_max": 3.3
             }
+          },
+          "8": {
+            "1": {
+              "tan": 2.2,
+              "fuku_min": 1.1,
+              "fuku_max": 1.3
+            },
+            "2": {
+              "tan": 24.5,
+              "fuku_min": 5.3,
+              "fuku_max": 8.4
+            },
+            "3": {
+              "tan": 2.0,
+              "fuku_min": 1.2,
+              "fuku_max": 1.8
+            },
+            "4": {
+              "tan": 21.9,
+              "fuku_min": 5.2,
+              "fuku_max": 8.2
+            },
+            "5": {
+              "tan": 10.0,
+              "fuku_min": 2.9,
+              "fuku_max": 4.4
+            },
+            "6": {
+              "tan": 18.5,
+              "fuku_min": 4.6,
+              "fuku_max": 7.2
+            },
+            "7": {
+              "tan": 11.7,
+              "fuku_min": 3.8,
+              "fuku_max": 6.0
+            }
           }
         }
       },
-      "jra_odds_updated": "2026-12-12T13:38:25.988383+09:00"
+      "jra_odds_updated": "2026-12-12T13:48:26.170863+09:00"
     }
   },
   "_settings": {
