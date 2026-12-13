@@ -185867,6 +185867,68 @@
               "fuku_min": 1.4,
               "fuku_max": 7.4
             }
+          },
+          "10": {
+            "1": {
+              "tan": 30.4,
+              "fuku_min": 4.9,
+              "fuku_max": 8.4
+            },
+            "2": {
+              "tan": 58.2,
+              "fuku_min": 6.8,
+              "fuku_max": 11.9
+            },
+            "3": {
+              "tan": 79.2,
+              "fuku_min": 10.2,
+              "fuku_max": 17.9
+            },
+            "4": {
+              "tan": 6.4,
+              "fuku_min": 1.8,
+              "fuku_max": 2.8
+            },
+            "5": {
+              "tan": 3.9,
+              "fuku_min": 1.2,
+              "fuku_max": 1.7
+            },
+            "6": {
+              "tan": 18.4,
+              "fuku_min": 2.8,
+              "fuku_max": 4.6
+            },
+            "7": {
+              "tan": 8.2,
+              "fuku_min": 2.3,
+              "fuku_max": 3.7
+            },
+            "8": {
+              "tan": 19.0,
+              "fuku_min": 3.6,
+              "fuku_max": 6.2
+            },
+            "9": {
+              "tan": 3.0,
+              "fuku_min": 1.2,
+              "fuku_max": 1.6
+            },
+            "10": {
+              "tan": 5.0,
+              "fuku_min": 1.5,
+              "fuku_max": 2.3
+            },
+            "11": {
+              "tan": 95.4,
+              "fuku_min": 13.6,
+              "fuku_max": 23.9
+            },
+            "12": {
+              "tan": 58.2,
+              "fuku_min": 8.4,
+              "fuku_max": 14.7
+            }
           }
         },
         "中京(日)": {
@@ -186535,7 +186597,7 @@
           }
         }
       },
-      "jra_odds_updated": "2026-12-13T14:38:28.069126+09:00"
+      "jra_odds_updated": "2026-12-13T14:55:31.187663+09:00"
     }
   },
   "_settings": {
