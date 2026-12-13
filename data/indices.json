@@ -184564,6 +184564,95 @@
         }
       },
       "jra_odds_updated": "2026-12-12T16:18:27.839331+09:00"
+    },
+    "2026-12-13": {
+      "jra_odds": {
+        "中山(日)": {
+          "1": {
+            "1": {
+              "tan": 15.9,
+              "fuku_min": 3.1,
+              "fuku_max": 4.6
+            },
+            "2": {
+              "tan": 80.1,
+              "fuku_min": 14.0,
+              "fuku_max": 21.4
+            },
+            "3": {
+              "tan": 118.3,
+              "fuku_min": 17.6,
+              "fuku_max": 27.0
+            },
+            "4": {
+              "tan": 110.6,
+              "fuku_min": 16.4,
+              "fuku_max": 25.2
+            },
+            "5": {
+              "tan": 4.1,
+              "fuku_min": 1.7,
+              "fuku_max": 2.1
+            },
+            "6": {
+              "tan": 72.8,
+              "fuku_min": 8.9,
+              "fuku_max": 13.6
+            },
+            "7": {
+              "tan": 8.9,
+              "fuku_min": 2.6,
+              "fuku_max": 3.7
+            },
+            "8": {
+              "tan": 21.6,
+              "fuku_min": 4.5,
+              "fuku_max": 6.8
+            },
+            "9": {
+              "tan": 7.7,
+              "fuku_min": 2.3,
+              "fuku_max": 3.2
+            },
+            "10": {
+              "tan": 18.9,
+              "fuku_min": 3.8,
+              "fuku_max": 5.7
+            },
+            "11": {
+              "tan": 17.7,
+              "fuku_min": 3.5,
+              "fuku_max": 5.2
+            },
+            "12": {
+              "tan": 9.0,
+              "fuku_min": 2.4,
+              "fuku_max": 3.5
+            },
+            "13": {
+              "tan": 3.6,
+              "fuku_min": 1.4,
+              "fuku_max": 1.7
+            },
+            "14": {
+              "tan": 9.2,
+              "fuku_min": 2.3,
+              "fuku_max": 3.4
+            },
+            "15": {
+              "tan": 125.2,
+              "fuku_min": 23.1,
+              "fuku_max": 35.4
+            },
+            "16": {
+              "tan": 133.4,
+              "fuku_min": 21.3,
+              "fuku_max": 32.7
+            }
+          }
+        }
+      },
+      "jra_odds_updated": "2026-12-13T09:43:31.538917+09:00"
     }
   },
   "_settings": {
