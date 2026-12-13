@@ -186825,10 +186825,87 @@
               "fuku_min": 2.0,
               "fuku_max": 2.8
             }
+          },
+          "12": {
+            "1": {
+              "tan": 3.8,
+              "fuku_min": 1.4,
+              "fuku_max": 1.8
+            },
+            "2": {
+              "tan": 12.6,
+              "fuku_min": 3.5,
+              "fuku_max": 5.2
+            },
+            "3": {
+              "tan": 9.6,
+              "fuku_min": 2.5,
+              "fuku_max": 3.7
+            },
+            "4": {
+              "tan": 83.6,
+              "fuku_min": 10.5,
+              "fuku_max": 16.2
+            },
+            "5": {
+              "tan": 12.4,
+              "fuku_min": 3.0,
+              "fuku_max": 4.4
+            },
+            "6": {
+              "tan": 7.1,
+              "fuku_min": 1.8,
+              "fuku_max": 2.6
+            },
+            "7": {
+              "tan": 79.5,
+              "fuku_min": 7.4,
+              "fuku_max": 11.4
+            },
+            "8": {
+              "tan": 10.6,
+              "fuku_min": 2.6,
+              "fuku_max": 3.8
+            },
+            "9": {
+              "tan": 27.6,
+              "fuku_min": 3.4,
+              "fuku_max": 5.0
+            },
+            "10": {
+              "tan": 68.1,
+              "fuku_min": 8.7,
+              "fuku_max": 13.4
+            },
+            "11": {
+              "tan": 34.5,
+              "fuku_min": 5.8,
+              "fuku_max": 8.8
+            },
+            "12": {
+              "tan": 154.5,
+              "fuku_min": 20.2,
+              "fuku_max": 31.3
+            },
+            "13": {
+              "tan": 23.8,
+              "fuku_min": 4.0,
+              "fuku_max": 6.0
+            },
+            "14": {
+              "tan": 116.7,
+              "fuku_min": 12.8,
+              "fuku_max": 19.8
+            },
+            "15": {
+              "tan": 3.0,
+              "fuku_min": 1.5,
+              "fuku_max": 1.9
+            }
           }
         }
       },
-      "jra_odds_updated": "2026-12-13T15:33:28.371497+09:00"
+      "jra_odds_updated": "2026-12-13T15:54:25.820520+09:00"
     }
   },
   "_settings": {
