@@ -187843,6 +187843,68 @@
               "fuku_min": 1.7,
               "fuku_max": 2.2
             }
+          },
+          "11": {
+            "1": {
+              "tan": 5.5,
+              "fuku_min": 1.6,
+              "fuku_max": 2.2
+            },
+            "2": {
+              "tan": 14.0,
+              "fuku_min": 3.8,
+              "fuku_max": 5.9
+            },
+            "3": {
+              "tan": 12.7,
+              "fuku_min": 2.9,
+              "fuku_max": 4.4
+            },
+            "4": {
+              "tan": 38.1,
+              "fuku_min": 4.4,
+              "fuku_max": 6.9
+            },
+            "5": {
+              "tan": 14.8,
+              "fuku_min": 3.2,
+              "fuku_max": 4.9
+            },
+            "6": {
+              "tan": 2.5,
+              "fuku_min": 1.2,
+              "fuku_max": 1.4
+            },
+            "7": {
+              "tan": 11.9,
+              "fuku_min": 2.8,
+              "fuku_max": 4.2
+            },
+            "8": {
+              "tan": 11.8,
+              "fuku_min": 2.6,
+              "fuku_max": 4.0
+            },
+            "9": {
+              "tan": 16.7,
+              "fuku_min": 3.4,
+              "fuku_max": 5.2
+            },
+            "10": {
+              "tan": 6.0,
+              "fuku_min": 1.7,
+              "fuku_max": 2.5
+            },
+            "11": {
+              "tan": 34.4,
+              "fuku_min": 5.0,
+              "fuku_max": 7.7
+            },
+            "12": {
+              "tan": 54.5,
+              "fuku_min": 7.9,
+              "fuku_max": 12.3
+            }
           }
         },
         "阪神(土)": {
@@ -189285,7 +189347,7 @@
           }
         }
       },
-      "jra_odds_updated": "2026-12-19T14:58:28.161368+09:00"
+      "jra_odds_updated": "2026-12-19T15:13:26.401059+09:00"
     }
   },
   "_settings": {
