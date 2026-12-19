@@ -187927,6 +187927,68 @@
               "fuku_min": 3.0,
               "fuku_max": 4.0
             }
+          },
+          "6": {
+            "1": {
+              "tan": 1.7,
+              "fuku_min": 1.1,
+              "fuku_max": 1.2
+            },
+            "2": {
+              "tan": 5.2,
+              "fuku_min": 1.7,
+              "fuku_max": 2.9
+            },
+            "3": {
+              "tan": 45.6,
+              "fuku_min": 9.3,
+              "fuku_max": 17.5
+            },
+            "4": {
+              "tan": 18.7,
+              "fuku_min": 2.5,
+              "fuku_max": 4.4
+            },
+            "5": {
+              "tan": 41.3,
+              "fuku_min": 4.7,
+              "fuku_max": 8.7
+            },
+            "6": {
+              "tan": 21.9,
+              "fuku_min": 3.2,
+              "fuku_max": 5.7
+            },
+            "7": {
+              "tan": 7.4,
+              "fuku_min": 1.7,
+              "fuku_max": 2.8
+            },
+            "8": {
+              "tan": 15.9,
+              "fuku_min": 2.9,
+              "fuku_max": 5.1
+            },
+            "9": {
+              "tan": 11.6,
+              "fuku_min": 1.8,
+              "fuku_max": 3.0
+            },
+            "10": {
+              "tan": 55.8,
+              "fuku_min": 10.3,
+              "fuku_max": 19.3
+            },
+            "11": {
+              "tan": 62.7,
+              "fuku_min": 6.9,
+              "fuku_max": 13.0
+            },
+            "12": {
+              "tan": 30.8,
+              "fuku_min": 4.1,
+              "fuku_max": 7.5
+            }
           }
         },
         "中山(土)": {
@@ -188332,7 +188394,7 @@
           }
         }
       },
-      "jra_odds_updated": "2026-12-19T12:28:23.727965+09:00"
+      "jra_odds_updated": "2026-12-19T12:38:26.295462+09:00"
     }
   },
   "_settings": {
