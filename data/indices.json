@@ -190079,6 +190079,83 @@
               "fuku_min": 15.6,
               "fuku_max": 21.0
             }
+          },
+          "6": {
+            "1": {
+              "tan": 27.0,
+              "fuku_min": 4.1,
+              "fuku_max": 8.0
+            },
+            "2": {
+              "tan": 17.5,
+              "fuku_min": 2.9,
+              "fuku_max": 5.5
+            },
+            "3": {
+              "tan": 69.5,
+              "fuku_min": 6.9,
+              "fuku_max": 14.0
+            },
+            "4": {
+              "tan": 6.7,
+              "fuku_min": 1.8,
+              "fuku_max": 3.2
+            },
+            "5": {
+              "tan": 1.5,
+              "fuku_min": 1.1,
+              "fuku_max": 1.1
+            },
+            "6": {
+              "tan": 22.4,
+              "fuku_min": 3.3,
+              "fuku_max": 6.5
+            },
+            "7": {
+              "tan": 51.8,
+              "fuku_min": 4.4,
+              "fuku_max": 8.6
+            },
+            "8": {
+              "tan": 13.5,
+              "fuku_min": 2.5,
+              "fuku_max": 4.8
+            },
+            "9": {
+              "tan": 73.0,
+              "fuku_min": 8.3,
+              "fuku_max": 17.0
+            },
+            "10": {
+              "tan": 94.2,
+              "fuku_min": 10.9,
+              "fuku_max": 22.3
+            },
+            "11": {
+              "tan": 30.1,
+              "fuku_min": 3.5,
+              "fuku_max": 6.9
+            },
+            "12": {
+              "tan": 59.0,
+              "fuku_min": 7.3,
+              "fuku_max": 14.8
+            },
+            "13": {
+              "tan": 35.6,
+              "fuku_min": 4.4,
+              "fuku_max": 8.7
+            },
+            "14": {
+              "tan": 118.4,
+              "fuku_min": 12.9,
+              "fuku_max": 26.4
+            },
+            "15": {
+              "tan": 10.6,
+              "fuku_min": 1.7,
+              "fuku_max": 2.9
+            }
           }
         },
         "阪神(日)": {
@@ -190764,7 +190841,7 @@
           }
         }
       },
-      "jra_odds_updated": "2026-12-20T12:23:35.922391+09:00"
+      "jra_odds_updated": "2026-12-20T12:33:30.015362+09:00"
     }
   },
   "_settings": {
