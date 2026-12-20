@@ -190411,6 +190411,78 @@
               "fuku_min": 3.6,
               "fuku_max": 6.2
             }
+          },
+          "6": {
+            "1": {
+              "tan": 3.6,
+              "fuku_min": 1.4,
+              "fuku_max": 1.8
+            },
+            "2": {
+              "tan": 12.4,
+              "fuku_min": 2.9,
+              "fuku_max": 4.2
+            },
+            "3": {
+              "tan": 123.0,
+              "fuku_min": 20.5,
+              "fuku_max": 30.6
+            },
+            "4": {
+              "tan": 5.2,
+              "fuku_min": 1.7,
+              "fuku_max": 2.4
+            },
+            "5": {
+              "tan": 39.1,
+              "fuku_min": 6.0,
+              "fuku_max": 8.9
+            },
+            "6": {
+              "tan": 40.5,
+              "fuku_min": 6.8,
+              "fuku_max": 10.0
+            },
+            "7": {
+              "tan": 68.5,
+              "fuku_min": 11.1,
+              "fuku_max": 16.5
+            },
+            "8": {
+              "tan": 5.0,
+              "fuku_min": 1.6,
+              "fuku_max": 2.1
+            },
+            "9": {
+              "tan": 75.8,
+              "fuku_min": 12.5,
+              "fuku_max": 18.7
+            },
+            "10": {
+              "tan": 8.1,
+              "fuku_min": 2.5,
+              "fuku_max": 3.6
+            },
+            "11": {
+              "tan": 18.7,
+              "fuku_min": 3.3,
+              "fuku_max": 4.8
+            },
+            "12": {
+              "tan": 87.3,
+              "fuku_min": 12.7,
+              "fuku_max": 19.0
+            },
+            "13": {
+              "tan": 5.6,
+              "fuku_min": 1.9,
+              "fuku_max": 2.6
+            },
+            "14": {
+              "tan": 16.1,
+              "fuku_min": 3.5,
+              "fuku_max": 5.0
+            }
           }
         },
         "中京(日)": {
@@ -190841,7 +190913,7 @@
           }
         }
       },
-      "jra_odds_updated": "2026-12-20T12:33:30.015362+09:00"
+      "jra_odds_updated": "2026-12-20T12:43:25.841907+09:00"
     }
   },
   "_settings": {
