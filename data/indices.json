@@ -192445,6 +192445,98 @@
               "fuku_min": 15.7,
               "fuku_max": 29.1
             }
+          },
+          "2": {
+            "1": {
+              "tan": 13.6,
+              "fuku_min": 2.9,
+              "fuku_max": 4.3
+            },
+            "2": {
+              "tan": 93.9,
+              "fuku_min": 13.6,
+              "fuku_max": 20.7
+            },
+            "3": {
+              "tan": 2.9,
+              "fuku_min": 1.4,
+              "fuku_max": 1.9
+            },
+            "4": {
+              "tan": 4.8,
+              "fuku_min": 1.5,
+              "fuku_max": 2.1
+            },
+            "5": {
+              "tan": 98.1,
+              "fuku_min": 12.9,
+              "fuku_max": 19.6
+            },
+            "6": {
+              "tan": 207.3,
+              "fuku_min": 28.0,
+              "fuku_max": 43.0
+            },
+            "7": {
+              "tan": 68.5,
+              "fuku_min": 10.2,
+              "fuku_max": 15.5
+            },
+            "8": {
+              "tan": 227.3,
+              "fuku_min": 29.9,
+              "fuku_max": 45.8
+            },
+            "9": {
+              "tan": 4.9,
+              "fuku_min": 1.5,
+              "fuku_max": 2.0
+            },
+            "10": {
+              "tan": 15.8,
+              "fuku_min": 3.2,
+              "fuku_max": 4.7
+            },
+            "11": {
+              "tan": 42.7,
+              "fuku_min": 6.9,
+              "fuku_max": 10.4
+            },
+            "12": {
+              "tan": 491.5,
+              "fuku_min": 92.3,
+              "fuku_max": 141.6
+            },
+            "13": {
+              "tan": 8.3,
+              "fuku_min": 2.2,
+              "fuku_max": 3.1
+            },
+            "14": {
+              "tan": 8.1,
+              "fuku_min": 2.2,
+              "fuku_max": 3.2
+            },
+            "15": {
+              "tan": 47.9,
+              "fuku_min": 8.0,
+              "fuku_max": 12.2
+            },
+            "16": {
+              "tan": 214.7,
+              "fuku_min": 21.8,
+              "fuku_max": 33.5
+            },
+            "17": {
+              "tan": 207.7,
+              "fuku_min": 29.6,
+              "fuku_max": 45.4
+            },
+            "18": {
+              "tan": 52.7,
+              "fuku_min": 8.4,
+              "fuku_max": 12.7
+            }
           }
         },
         "中山(土)": {
@@ -192532,7 +192624,7 @@
           }
         }
       },
-      "jra_odds_updated": "2026-12-26T09:53:27.964812+09:00"
+      "jra_odds_updated": "2026-12-26T10:08:26.618844+09:00"
     }
   },
   "_settings": {
